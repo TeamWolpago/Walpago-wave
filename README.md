@@ -10,6 +10,7 @@ AI:ON 2026 · 접수번호 T-2026-0038 · 팀 월파고
 AI가 **안전 · 주의 · 위험** 등급을 바로 알려 주고 파도가 호안을 넘는 모습을 3D로 보여 줍니다.
 
 ![대시보드 화면](docs/images/dashboard_main.png)
+▶ **시연 영상**: [YouTube에서 보기](https://youtu.be/feo3OJL6s-s)
 
 ## 왜 만들었나
 
