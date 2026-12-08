@@ -360,7 +360,7 @@ const gradeMat = new THREE.MeshBasicMaterial({ color: P.grade_color, toneMapped:
 const gradeBase = new THREE.Color(P.grade_color), gradeHi = new THREE.Color(P.grade_color).lerp(new THREE.Color('#ffffff'), 0.35);
 const gz0 = Z0 - EXT, gz1 = Z0 + L + EXT;
 const gradeStrip = box(-0.06, pw + 0.06, ground + 0.02, P.crest_parapet + 0.08, gradeMat, gz0, gz1, false);   // 호안 꼭대기(방파벽 1.2 m 전체) = 위험 등급 색
-const gradeCapMat = new THREE.MeshBasicMaterial({ color: P.grade_color, toneMapped: false, fog: false, depthTest: false, transparent: true, opacity: 1 });   // 물보라보다 나중에 그려짐
+const gradeCapMat = new THREE.MeshBasicMaterial({ color: P.grade_color, toneMapped: false, fog: false, depthTest: true, transparent: true, opacity: 1 });   // 물보라보다 나중에 그려짐 (v45: 가로등·차 같은 앞쪽 물체에는 가려지게 — 전에는 가로등을 뚫고 보였음)
 const gradeCap = box(-0.15, pw + 0.15, P.crest_parapet + 0.06, P.crest_parapet + 0.26, gradeCapMat, gz0, gz1, false);
 gradeCap.renderOrder = 10;   // 꼭대기 윗선은 물보라에 가려도 보이게
 box(10.0, xLandEnd, TANK ? baseY : toe - 2, ground - 0.02, new THREE.MeshStandardMaterial({ color: 0x5b5346, roughness: 1 }), Z0, Z0 + L, false);
